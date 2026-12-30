@@ -5,18 +5,15 @@ Voice input for [pi](https://github.com/earendil-works/pi). Hold a shortcut, spe
 - **Local:** speech recognition runs on your machine. No API key, and audio is never uploaded or saved.
 - **Small:** a one-time 35 MB model download, then it works offline.
 
-> **Status: early development.** Not on npm yet. Developed on an Apple Silicon Mac; other platforms are untested.
+> **Status: early development.** Developed on an Apple Silicon Mac; other platforms are untested.
 > Planned next: recognizing the function, type and file names in your repo.
 
-## Try it
+## Install
 
 Needs pi and Node 22.19 or newer.
 
 ```sh
-git clone https://github.com/Rohithj47/pi-agent-voice.git
-cd pi-agent-voice
-npm install --omit=dev
-pi -e .
+pi install npm:pi-agent-voice
 ```
 
 pi asks before downloading the model on first use.
@@ -41,5 +38,9 @@ Like every pi extension, this runs with your full user permissions.
 - [TinyASR](https://github.com/dkaraush/tinyasr) speech recognition (Apache-2.0). Its WebAssembly builds are bundled in [`vendor/tinyasr`](vendor/tinyasr/SOURCE.md).
 - [Silero VAD](https://github.com/snakers4/silero-vad) voice detection (MIT), downloaded with the model.
 - [handy-recorder](https://github.com/handy-computer/handy-recorder) microphone capture (MIT).
+
+## License
+
+[MIT](LICENSE). Bundled TinyASR files are [Apache-2.0](vendor/tinyasr/LICENSE).
 
 Unofficial, not affiliated with pi.
